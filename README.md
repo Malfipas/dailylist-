@@ -1,8 +1,11 @@
 # DailyList - 一个简单的待办事项应用
 
 这是一个使用 Android Studio、Kotlin、Jetpack Compose、Hilt 和 Room 开发的简单待办事项应用。
+
 原型参见：https://modao.cc/proto/zYvyUNaotc5ez0zDDF1AU/sharing?view_mode=read_only&screen=rbpVEJtgAasw11i9z
+
 产品报告参见：https://github.com/Malfipas/dailylist-/blob/main/DailyList产品报告.docx
+
 PRD文档参见：https://github.com/Malfipas/dailylist-/blob/main/DailyList需求说明书.docx
 
 ## 功能
